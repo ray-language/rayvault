@@ -52,9 +52,7 @@ pub fn verify(path: string) -> Result<int, string> {
     let text = fs.read_file(path)?;
     var prev = GENESIS;
     var n = 0;
-    for line in text.split(
-        "\n"
-    ) {
+    for line in text.split("\n") {
         if (line == "") {
             continue;
         }
