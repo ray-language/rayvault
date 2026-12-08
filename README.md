@@ -84,7 +84,7 @@ src/audit.ray    el log de auditoría encadenado
 
 ## Hallazgos de dogfood
 
-En `../findings/open/rayvault-1.27.85.md`. Re-medido con 1.27.86 y oidc 0.2.0: #289 arreglado: rayvault usa ya `verify_access_token_for`; #290 (rayauth) sin re-medir.
+En `../findings/open/rayvault-1.27.85.md`. Re-medido con 1.27.86 y oidc 0.2.0: #289 arreglado: rayvault usa ya `verify_access_token_for`; #290 (rayauth) re-medido con 1.27.129 (`rayvault-1.27.129.md`): sigue abierto, rayauth 0.8.0 pone el client_id en `aud` e ignora `resource`.
 
 Lo que se encontró con 1.27.85:
 

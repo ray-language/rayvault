@@ -109,10 +109,7 @@ pub fn parse(src: string) -> Result<Config, string> {
         .unwrap_or(str_of(e, "server.issuer", "")?);
     c.scope = str_of(e, "server.scope", c.scope)?;
     c.audience = str_of(e, "server.audience", c.audience)?;
-    for i in 0..toml.toml_array_len(
-        e,
-        "policy"
-    ) {
+    for i in 0..toml.toml_array_len(e, "policy") {
         let p = "policy.${i}";
         let subject = str_of(e, "${p}.subject", "")?;
         let ok_subject = subject == "root"

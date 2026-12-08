@@ -2,7 +2,9 @@
 name = "rayvault"
 version = "0.1.0"
 license = "Apache-2.0"
-raylang = "1.27.86"
+# 1.27.129: re-measured (../findings/open/rayvault-1.27.129.md): rayauth still puts the client_id
+# in aud and ignores resource (#290), so the scope stays the check.
+raylang = "1.27.129"
 
 [dependencies]
 net = "^0.14.0"
